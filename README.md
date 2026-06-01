@@ -26,6 +26,13 @@
     ![Dart](https://img.shields.io/badge/Dart-0175C2.svg?style=for-the-badge&logo=dart&logoColor=white)
 
 <br>   
+
+- **Artificial Intelligence**:
+  
+   ![NLP](https://img.shields.io/badge/NLP-5A189A.svg?style=for-the-badge&logoColor=white)
+   ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C.svg?style=for-the-badge&logo=langchain&logoColor=white)
+  
+<br>
     
 - **Front-End Development**:
   

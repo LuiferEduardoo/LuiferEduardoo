@@ -31,6 +31,8 @@
   
    ![NLP](https://img.shields.io/badge/NLP-5A189A.svg?style=for-the-badge&logoColor=white)
    ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C.svg?style=for-the-badge&logo=langchain&logoColor=white)
+   ![RAG](https://img.shields.io/badge/RAG-0F766E.svg?style=for-the-badge&logoColor=white)
+
   
 <br>
     
